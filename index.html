@@ -5,115 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yicheng Xing</title>
 <meta name="description" content="Yicheng Xing is a Ph.D. student at Tsinghua University working on computer architecture, heterogeneous computing, and efficient systems for large language models.">
+<link rel="alternate" hreflang="zh-Hans" href="zh/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23660874'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' text-anchor='middle' fill='white'%3EX%3C/text%3E%3C/svg%3E">
-<style>
-  :root {
-    --bg: #fbfaf8;
-    --fg: #1f2328;
-    --muted: #5d6673;
-    --accent: #660874;
-    --rule: #e3dfd8;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", serif;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #15171b;
-      --fg: #e7e5e1;
-      --muted: #9aa3af;
-      --accent: #d3a9e6;
-      --rule: #2b2f36;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--fg);
-    font-family: var(--sans);
-    font-size: 17px;
-    line-height: 1.65;
-  }
-  main {
-    max-width: 46rem;
-    margin: 0 auto;
-    padding: 4.5rem 1.25rem 4rem;
-  }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 0.18em; }
-
-  header { margin-bottom: 3rem; }
-  h1 {
-    font-family: var(--serif);
-    font-weight: 600;
-    font-size: clamp(2.1rem, 6vw, 2.9rem);
-    line-height: 1.15;
-    letter-spacing: -0.01em;
-    margin: 0 0 0.4rem;
-    text-wrap: balance;
-  }
-  h1 .zh {
-    font-size: 0.55em;
-    font-weight: 400;
-    color: var(--muted);
-    margin-left: 0.5em;
-    letter-spacing: 0.04em;
-    white-space: nowrap;
-  }
-  .role { color: var(--muted); margin: 0 0 1.1rem; }
-  .links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.4rem; margin: 0; padding: 0; list-style: none; }
-  .links a { font-weight: 500; }
-
-  section { margin-top: 2.6rem; }
-  h2 {
-    font-family: var(--sans);
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin: 0 0 1rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid var(--rule);
-  }
-  p { margin: 0 0 0.9rem; }
-
-  ul.items { list-style: none; margin: 0; padding: 0; }
-  ul.items > li { margin: 0 0 1.15rem; }
-  ul.items > li:last-child { margin-bottom: 0; }
-  .title { font-family: var(--serif); font-size: 1.08rem; font-weight: 600; line-height: 1.4; }
-  .meta { color: var(--muted); font-size: 0.94rem; }
-  .me { color: var(--fg); font-weight: 600; }
-  .note { color: var(--muted); font-size: 0.94rem; margin-top: 1.15rem; }
-
-  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-  .row .when {
-    color: var(--muted);
-    font-size: 0.9rem;
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-  }
-  .org { font-weight: 600; }
-
-  footer {
-    margin-top: 3.5rem;
-    padding-top: 1rem;
-    border-top: 1px solid var(--rule);
-    color: var(--muted);
-    font-size: 0.86rem;
-  }
-  @media (max-width: 34rem) {
-    body { font-size: 16px; }
-    main { padding-top: 3rem; }
-    .row { flex-direction: column; gap: 0; }
-  }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
+  <nav class="lang" aria-label="Language">
+    <span aria-current="page">English</span>
+    <a href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+  </nav>
+
   <header>
-    <h1>Yicheng Xing<span class="zh" lang="zh-Hans">邢毅诚</span></h1>
+    <h1>Yicheng Xing<span class="alt" lang="zh-Hans">邢毅诚</span></h1>
     <p class="role">Ph.D. student, Tsinghua University</p>
     <ul class="links">
       <li><a href="https://github.com/myonie-git">GitHub</a></li>
@@ -137,12 +41,27 @@
         <div class="meta">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2026</div>
       </li>
       <li>
+        <div class="title">Communication-Aware Expert Placement for Mixture-of-Experts LLM Serving</div>
+        <div class="meta"><span class="me">Yicheng Xing</span>, et al.</div>
+        <div class="meta">Under review at ASPLOS 2027</div>
+      </li>
+      <li>
+        <div class="title">CoGPU: Elastic Multi-GPU Sharing with Dedicated-Grade Isolation</div>
+        <div class="meta"><span class="me">Yicheng Xing</span>, et al.</div>
+        <div class="meta">Under review at OSDI 2027</div>
+      </li>
+      <li>
+        <div class="title">Reusing Key-Value Records across Queries in Sparse-Attention LLM Accelerators</div>
+        <div class="meta"><span class="me">Yicheng Xing</span>, et al.</div>
+        <div class="meta">Under review at DAC 2027</div>
+      </li>
+      <li>
         <div class="title">Mooring: KV-Aware Modeling and Design-Space Exploration of Heterogeneous GPU and Manycore Systems for MoE Inference</div>
         <div class="meta">Leshan Li, <span class="me">Yicheng Xing</span>, Xiqiao Sun, Dahu Feng, Luping Shi, Rong Zhao</div>
         <div class="meta">Under review at IEEE TCAD</div>
       </li>
     </ul>
-    <p class="note">Three more first-author manuscripts are under double-blind review at ASPLOS 2027, OSDI 2027 and DAC 2027, on LLM serving, GPU sharing, and sparse-attention acceleration.</p>
+    <p class="note">Working titles are used for manuscripts under double-blind review.</p>
   </section>
 
   <section aria-labelledby="experience">
@@ -153,7 +72,7 @@
         <div class="meta">Research intern, Central Software Institute. LLM inference on Ascend NPUs: quantized KV-cache operators for sparse attention, contributed to openEuler GVirt.</div>
       </li>
       <li>
-        <div class="row"><span class="org" lang="zh-Hans">探微芯联科技</span><span class="when">Sep. 2025 – Apr. 2026</span></div>
+        <div class="row"><span class="org">Tanwei Chiplink</span><span class="when">Sep. 2025 – Apr. 2026</span></div>
         <div class="meta">Board design and high-speed interconnect integration for a many-core chip system.</div>
       </li>
       <li>
