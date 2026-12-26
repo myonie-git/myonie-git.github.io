@@ -43,7 +43,7 @@ main { max-width: 52rem; margin: 0 auto; padding: 2.6rem 1.25rem 4rem; }
 .intro .role { font-family: var(--sans); font-size: .92rem; color: var(--muted); margin: .45rem 0 1.2rem; }
 .intro p { margin: 0 0 .85rem; }
 .photo { flex: 0 0 9.5rem; margin: .4rem 0 0; }
-.photo img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 1px solid var(--line); }
+.photo img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 1px solid var(--line); }
 
 .mail { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .85rem; color: var(--muted); margin-top: 1.1rem !important; }
 .links { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; font-family: var(--sans); font-size: .92rem; margin: .35rem 0 0 !important; }
