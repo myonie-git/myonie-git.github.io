@@ -4,32 +4,150 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yicheng Xing</title>
-<meta name="description" content="Yicheng Xing is a Ph.D. student at Tsinghua University working on computer architecture, heterogeneous computing, and efficient systems for large language models.">
+<meta name="description" content="Yicheng Xing is a Ph.D. student at Tsinghua University working on systems for large language model inference: MoE serving, GPU sharing, heterogeneous systems and many-core chips.">
 <link rel="alternate" hreflang="zh-Hans" href="zh/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23660874'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' text-anchor='middle' fill='white'%3EX%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <nav class="lang" aria-label="Language">
-    <span aria-current="page">English</span>
-    <a href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
-  </nav>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">Yicheng Xing</a>
+    <nav class="sections" aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#papers">Papers</a>
+      <a href="#experience">Experience</a>
+    </nav>
+    <nav class="lang" aria-label="Language">
+      <span aria-current="page">EN</span>
+      <a href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+    </nav>
+  </div>
+</header>
 
-  <header>
-    <h1>Yicheng Xing<span class="alt" lang="zh-Hans">邢毅诚</span></h1>
-    <p class="role">Ph.D. student, Tsinghua University</p>
-    <ul class="links">
-      <li><a href="https://github.com/myonie-git">GitHub</a></li>
-      <li><a href="https://github.com/myonie-git/Resume/blob/main/resume-zh_CN.pdf">CV (PDF, in Chinese)</a></li>
-      <li>xingyc23 [at] mails.tsinghua.edu.cn</li>
-    </ul>
-  </header>
+<main class="wrap" id="top">
+  <section class="hero" aria-label="Introduction">
+    <div>
+      <h1>Yicheng Xing<span class="alt" lang="zh-Hans">邢毅诚</span></h1>
+      <p class="role">Ph.D. student, Tsinghua University</p>
+      <p class="lede">I build systems for large language model inference: serving MoE models, sharing GPUs without losing accuracy, and pairing GPUs with many-core chips.</p>
+      <ul class="tags">
+        <li>LLM serving</li>
+        <li>GPU sharing</li>
+        <li>Heterogeneous systems</li>
+        <li>Many-core chips</li>
+      </ul>
+      <p class="actions">
+        <a class="btn primary" href="https://github.com/myonie-git/Resume/blob/main/resume-zh_CN.pdf">CV (PDF, in Chinese)</a>
+        <a class="btn" href="https://github.com/myonie-git">GitHub</a>
+        <span class="mail">xingyc23 [at] mails.tsinghua.edu.cn</span>
+      </p>
+    </div>
+    <img class="hero-art" src="img/hero.svg" alt="" width="360" height="280">
+  </section>
 
   <section aria-labelledby="about">
     <h2 id="about">About</h2>
-    <p>I am a Ph.D. student at the Center for Brain-Inspired Computing Research, Department of Precision Instrument, Tsinghua University, advised by Prof. Luping Shi and Prof. Rong Zhao. I received my B.E. degree in electronic information engineering from Zhejiang University in 2023.</p>
-    <p>My research interests include computer architecture, heterogeneous computing, and efficient systems for large language models. My recent work covers LLM serving, GPU sharing, performance modeling of heterogeneous systems, and many-core chip design.</p>
+    <div class="prose">
+      <p>I am a Ph.D. student at the Center for Brain-Inspired Computing Research, Department of Precision Instrument, Tsinghua University, advised by Prof. Luping Shi and Prof. Rong Zhao. I received my B.E. degree in electronic information engineering from Zhejiang University in 2023, with a second degree in computer science and technology.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="news">
+    <h2 id="news">News</h2>
+    <ul class="news">
+      <li><time datetime="2026-12">Dec 2026</time><span>Two preprints are on arXiv, with code: <a href="https://arxiv.org/abs/2612.37069">Moeving</a> on expert placement for MoE serving, and <a href="https://arxiv.org/abs/2612.37091">Dresha</a> on whole-GPU sharing.</span></li>
+      <li><time datetime="2026">2026</time><span>BACON is accepted to IEEE Transactions on Computer-Aided Design (TCAD).</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="research">
+    <h2 id="research">Research</h2>
+    <div class="cards">
+      <article class="card">
+        <img class="ill" src="img/moeving.svg" alt="The same experts placed on four GPUs in two ways: the token-balanced placement has one slow GPU because of communication, the latency-aware placement finishes earlier" width="320" height="180" loading="lazy">
+        <div class="card-body">
+          <h3>Moeving<span class="sub">Expert placement for MoE serving that follows a drifting optimum</span></h3>
+          <p class="status"><span class="pill">arXiv 2026</span><a href="https://arxiv.org/abs/2612.37069">Paper</a><a href="https://github.com/myonie-git/moeving">Code</a></p>
+          <p class="desc">Serving systems place MoE experts by balancing token counts across GPUs. On 8×A100 and 8×RTX 3090 servers, the fastest placements are often far from token-balanced, because latency depends on how computation and communication interact.</p>
+          <p class="desc">Moeving predicts the latency of any placement and adjusts it online as the workload drifts at token, request and semantic timescales. It runs inside vLLM.</p>
+          <ul class="results">
+            <li><strong>−18.0%</strong><span>end-to-end latency on 8×A100</span></li>
+            <li><strong>−43.4%</strong><span>on 8×RTX 3090, both against token balance</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="ill" src="img/dresha.svg" alt="One GPU over time: kernels of an LLM service, with short exclusive windows for burst tests in between" width="320" height="180" loading="lazy">
+        <div class="card-body">
+          <h3>Dresha<span class="sub">Dedicated results without dedicated GPUs</span></h3>
+          <p class="status"><span class="pill">arXiv 2026</span><a href="https://arxiv.org/abs/2612.37091">Paper</a><a href="https://github.com/myonie-git/PAOD">Code</a></p>
+          <p class="desc">Kernel tuning and smoke tests need a whole GPU to time kernels correctly, so teams keep GPUs reserved for them. In a two-week trace of a 98-GPU cluster, those GPUs were busy 3% of the time.</p>
+          <p class="desc">Dresha sits between applications and the GPU driver and changes neither. It hands the whole GPU to a test between kernels or in idle gaps of a running service, keeps each test in its own context, and lends memory that the service reserved but does not use.</p>
+          <ul class="results">
+            <li><strong>≤1%</strong><span>median timing error against a dedicated GPU</span></li>
+            <li><strong>1 of 9</strong><span>sharing methods that keeps both the service SLO and accurate timings</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="ill" src="img/mooring.svg" alt="GPU memory shared by expert weights and the KV cache; moving cold experts to many-core chips leaves more room for the KV cache" width="320" height="180" loading="lazy">
+        <div class="card-body">
+          <h3>Mooring<span class="sub">GPUs and many-core chips for MoE inference</span></h3>
+          <p class="status"><span class="pill">Under review, IEEE TCAD</span></p>
+          <p class="desc">Expert weights and the KV cache share GPU memory, so a MoE service runs out of room for requests while its GPUs still have compute to spare.</p>
+          <p class="desc">Mooring models what each expert costs in memory and in displaced KV space, decides which experts stay on GPUs and which move to many-core chips, and explores chip designs and system mixes across 1,848 configurations.</p>
+          <ul class="results">
+            <li><strong>80 vs 55</strong><span>req/s: 8×H100 with 32 chips against 16×H100 (model estimate)</span></li>
+            <li><strong>7</strong><span>design rules for chip specs, system mix and expert mapping</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="ill" src="img/orderfree.svg" alt="KV records selected by five queries; reordering the queries turns many memory fetches into on-chip hits" width="320" height="180" loading="lazy">
+        <div class="card-body">
+          <h3>OrderFree<span class="sub">Thrash-free KV reuse for sparse attention</span></h3>
+          <p class="status"><span class="pill">Under review, DAC 2027</span></p>
+          <p class="desc">In sparse attention, neighbouring queries select 68–80% of the same KV records, but on-chip SRAM holds only a small part of them and conventional caches thrash.</p>
+          <p class="desc">The queries in a window can run in any order, and their selections are known before any fetch. OrderFree reorders the queries and evicts the record used farthest ahead. It is implemented in 28 nm RTL.</p>
+          <ul class="results">
+            <li><strong>½</strong><span>the misses of the best conventional policy</span></li>
+            <li><strong>1.39–2.03×</strong><span>faster attention kernel in cycle-level simulation</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="ill" src="img/chip.svg" alt="From a 16-chiplet many-core package to a card with an FPGA and two chips, and an eight-card node" width="320" height="180" loading="lazy">
+        <div class="card-body">
+          <h3>Many-core chip system<span class="sub">From chiplets to a multi-card node (Tianjic-D)</span></h3>
+          <p class="status"><span class="pill">Project lead</span></p>
+          <p class="desc">A 256-core chip built from 16 chiplets in one package. It has been taped out and powered on.</p>
+          <p class="desc">I designed the FPGA controller and the LVDS and ACCLink data paths, the evaluation and compute boards, an eight-card node, and the Kubernetes-based integration with a cloud platform.</p>
+          <ul class="results">
+            <li><strong>256</strong><span>cores from 16 chiplets</span></li>
+            <li><strong>8 cards</strong><span>node design linked by ACCLink</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="ill" src="img/bacon.svg" alt="A robot arm with bounding boxes and obstacles, turned into a collision-detection accelerator by a parameterized template and tree search" width="320" height="180" loading="lazy">
+        <div class="card-body">
+          <h3>BACON<span class="sub">Collision-detection accelerators for any rigid-body robot</span></h3>
+          <p class="status"><span class="pill">IEEE TCAD 2026</span></p>
+          <p class="desc">Collision detection is a core step in robot motion planning, and each robot body calls for a different accelerator.</p>
+          <p class="desc">BACON generates accelerators from a parameterized template and tunes them for each robot with Monte Carlo tree search, handling static and moving obstacles separately. It was evaluated on six robots on a Xilinx VCU118 FPGA.</p>
+          <ul class="results">
+            <li><strong>17.85×</strong><span>faster than the CPU of a Jetson AGX Orin</span></li>
+            <li><strong>2.62×</strong><span>faster than its GPU</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section aria-labelledby="papers">
@@ -63,23 +181,39 @@
     </ul>
   </section>
 
-  <section aria-labelledby="experience">
-    <h2 id="experience">Experience</h2>
-    <ul class="items">
-      <li>
-        <div class="row"><span class="org">Huawei, 2012 Laboratories</span><span class="when">Aug. 2026 – Nov. 2026</span></div>
-        <div class="meta">Research intern, Central Software Institute. LLM inference on Ascend NPUs: quantized KV-cache operators for sparse attention, contributed to openEuler GVirt.</div>
-      </li>
-      <li>
-        <div class="row"><span class="org">Tanwei Chiplink</span><span class="when">Sep. 2025 – Apr. 2026</span></div>
-        <div class="meta">Board design and high-speed interconnect integration for a many-core chip system.</div>
-      </li>
-      <li>
-        <div class="row"><span class="org">Kuaishou Technology</span><span class="when">Jun. 2025 – Aug. 2025</span></div>
-        <div class="meta">Intern, high-performance networking group. Fault tolerance and fast start-up for large-scale training.</div>
-      </li>
-    </ul>
-  </section>
+  <div class="two">
+    <section aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+      <ul class="items">
+        <li>
+          <div class="row"><span class="org">Huawei, 2012 Laboratories</span><span class="when">Aug. 2026 – Nov. 2026</span></div>
+          <div class="meta">Research intern, Central Software Institute. LLM inference on Ascend NPUs: quantized KV-cache operators for sparse attention, contributed to openEuler GVirt.</div>
+        </li>
+        <li>
+          <div class="row"><span class="org">Tanwei Chiplink</span><span class="when">Sep. 2025 – Apr. 2026</span></div>
+          <div class="meta">Board design and high-speed interconnect integration for a many-core chip system.</div>
+        </li>
+        <li>
+          <div class="row"><span class="org">Kuaishou Technology</span><span class="when">Jun. 2025 – Aug. 2025</span></div>
+          <div class="meta">Intern, high-performance networking group. Fault tolerance and fast start-up for large-scale training.</div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <ul class="items">
+        <li>
+          <div class="row"><span class="org">Tsinghua University</span><span class="when">2023 – present</span></div>
+          <div class="meta">Ph.D. student, Department of Precision Instrument</div>
+        </li>
+        <li>
+          <div class="row"><span class="org">Zhejiang University</span><span class="when">2019 – 2023</span></div>
+          <div class="meta">B.E. in electronic information engineering, with a second degree in computer science and technology</div>
+        </li>
+      </ul>
+    </section>
+  </div>
 
   <section aria-labelledby="oss">
     <h2 id="oss">Open source</h2>
@@ -91,20 +225,6 @@
       <li>
         <div><a class="org" href="https://gitcode.com/openeuler/GVirt">openEuler GVirt</a></div>
         <div class="meta">Contributor. Quantized attention operators for the Ascend inference runtime.</div>
-      </li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="education">
-    <h2 id="education">Education</h2>
-    <ul class="items">
-      <li>
-        <div class="row"><span class="org">Tsinghua University</span><span class="when">2023 – present</span></div>
-        <div class="meta">Ph.D. student, Department of Precision Instrument</div>
-      </li>
-      <li>
-        <div class="row"><span class="org">Zhejiang University</span><span class="when">2019 – 2023</span></div>
-        <div class="meta">B.E. in electronic information engineering, with a second degree in computer science and technology</div>
       </li>
     </ul>
   </section>
