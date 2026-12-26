@@ -4,230 +4,156 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>邢毅诚</title>
-<meta name="description" content="邢毅诚，清华大学直博生，研究大模型推理系统：MoE 推理服务、GPU 共享、异构系统与众核芯片。">
+<meta name="description" content="邢毅诚，清华大学直博生，研究方向为大模型推理系统。">
 <link rel="alternate" hreflang="en" href="../">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23660874'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' text-anchor='middle' fill='white'%3EX%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<header class="top">
-  <div class="wrap top-in">
-    <a class="brand" href="#top">邢毅诚</a>
-    <nav class="sections" aria-label="页面导航">
-      <a href="#research">研究</a>
-      <a href="#papers">论文</a>
-      <a href="#experience">经历</a>
-    </nav>
-    <nav class="lang" aria-label="语言">
-      <a href="../" lang="en" hreflang="en">EN</a>
-      <span aria-current="page">中文</span>
-    </nav>
-  </div>
-</header>
+<main>
+  <div class="lang"><a href="../" lang="en" hreflang="en">English</a> · <span aria-current="page">中文</span></div>
 
-<main class="wrap" id="top">
-  <section class="hero" aria-label="简介">
+  <h1>邢毅诚<span class="alt" lang="en">Yicheng Xing</span></h1>
+  <p>我是清华大学精密仪器系类脑计算研究中心的直博生，导师是施路平教授和赵蓉教授。本科就读于浙江大学电子信息工程专业，同时修读了计算机科学与技术双学位。</p>
+  <p>我的研究方向是大模型推理系统。最近的项目主要关于 MoE 推理服务和 GPU 共享。更早一些做的是硬件，从 FPGA 加速器到一款众核芯片的板卡和互联。</p>
+  <p class="contact">邮箱：xingyc23 [at] mails.tsinghua.edu.cn · <a href="https://github.com/myonie-git/Resume/blob/main/resume-zh_CN.pdf">简历</a> · <a href="https://github.com/myonie-git">GitHub</a></p>
+
+  <h2>动态</h2>
+  <ul class="plain news">
+    <li><time datetime="2026-12">2026.12</time><span>Moeving 和 Dresha 两篇论文已在 arXiv 公开，代码已开源。</span></li>
+    <li><time datetime="2026">2026</time><span>BACON 被 IEEE TCAD 接收。</span></li>
+  </ul>
+
+  <h2>学术论文</h2>
+  <ul class="plain">
+    <li>
+      <div class="title" lang="en">BACON: A Body-Aware Framework for Parameterized Collision Detection Acceleration</div>
+      <div class="meta" lang="en"><span class="me">Yicheng Xing</span>, Dahu Feng, Hongyi Li, Xinglong Ji, Rong Zhao</div>
+      <div class="meta">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)，2026</div>
+    </li>
+    <li>
+      <div class="title" lang="en">Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving</div>
+      <div class="meta" lang="en"><span class="me">Yicheng Xing</span>, Xiayi Wang, Dahu Feng, Jianan Zhang, Yuping Zhao, Rong Zhao</div>
+      <div class="meta">arXiv:2612.37069，2026 · <a href="https://arxiv.org/abs/2612.37069">论文</a> · <a href="https://github.com/myonie-git/moeving">代码</a></div>
+    </li>
+    <li>
+      <div class="title" lang="en">Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha</div>
+      <div class="meta" lang="en"><span class="me">Yicheng Xing</span>, Dahu Feng, Luping Shi, Rong Zhao</div>
+      <div class="meta">arXiv:2612.37091，2026 · <a href="https://arxiv.org/abs/2612.37091">论文</a> · <a href="https://github.com/myonie-git/PAOD">代码</a></div>
+    </li>
+    <li>
+      <div class="title" lang="en">OrderFree: Thrash-Free Spatiotemporal KV Reuse for Sparse-Attention LLM Inference</div>
+      <div class="meta" lang="en"><span class="me">Yicheng Xing</span>, et al.</div>
+      <div class="meta">在投 DAC 2027</div>
+    </li>
+    <li>
+      <div class="title" lang="en">Mooring: KV-Aware Modeling and Design-Space Exploration of Heterogeneous GPU and Manycore Systems for MoE Inference</div>
+      <div class="meta" lang="en">Leshan Li, <span class="me">Yicheng Xing</span>, Xiqiao Sun, Dahu Feng, Luping Shi, Rong Zhao</div>
+      <div class="meta">在投 IEEE TCAD</div>
+    </li>
+  </ul>
+
+  <h2>实习经历</h2>
+  <ul class="plain">
+    <li>
+      <div class="row"><span class="title">华为 2012 实验室</span><span class="when">2026.08 – 2026.11</span></div>
+      <div class="meta">中央软件院，研究实习生。在昇腾 NPU 上实现面向稀疏注意力的 KV 缓存量化算子，代码已贡献到 openEuler GVirt。</div>
+    </li>
+    <li>
+      <div class="row"><span class="title">探微芯联科技</span><span class="when">2025.09 – 2026.04</span></div>
+      <div class="meta">众核芯片系统的板卡设计与高速互联集成。</div>
+    </li>
+    <li>
+      <div class="row"><span class="title">快手科技</span><span class="when">2025.06 – 2025.08</span></div>
+      <div class="meta">高性能网络研发组，实习生。大规模训练的容错与启动加速。</div>
+    </li>
+  </ul>
+
+  <h2>教育背景</h2>
+  <ul class="plain">
+    <li>
+      <div class="row"><span class="title">清华大学</span><span class="when">2023 – 至今</span></div>
+      <div class="meta">精密仪器系，直博生</div>
+    </li>
+    <li>
+      <div class="row"><span class="title">浙江大学</span><span class="when">2019 – 2023</span></div>
+      <div class="meta">电子信息工程，工学学士；计算机科学与技术双学位</div>
+    </li>
+  </ul>
+
+  <h2>开源项目</h2>
+  <ul class="plain">
+    <li><a class="title" href="https://github.com/doulujiyao12/npu-sim">NPU-SiM</a> <span class="meta">— 核心贡献者。面向多核 NPU 的仿真器，覆盖从单核到大规模集群。</span></li>
+    <li><a class="title" href="https://gitcode.com/openeuler/GVirt">openEuler GVirt</a> <span class="meta">— 贡献者。昇腾推理运行时中的注意力量化算子。</span></li>
+  </ul>
+
+  <h2>研究项目</h2>
+
+  <div class="project">
+    <figure>
+      <a href="../img/fig-moeving.webp"><img src="../img/fig-moeving.webp" alt="在 8×A100 和 8×RTX 3090 上，大量专家放置方案的加速比与 Token 分配不均衡度的散点图" width="1010" height="471" loading="lazy"></a>
+      <figcaption>图取自论文图 1：Token 越均衡的放置方案并不越快。</figcaption>
+    </figure>
     <div>
-      <h1>邢毅诚<span class="alt" lang="en">Yicheng Xing</span></h1>
-      <p class="role">清华大学 直博生</p>
-      <p class="lede">我做大模型推理的系统研究：MoE 模型的推理服务，在不损失准确性的前提下共享 GPU，以及 GPU 与众核芯片的协同。</p>
-      <ul class="tags">
-        <li>大模型推理服务</li>
-        <li>GPU 共享</li>
-        <li>异构系统</li>
-        <li>众核芯片</li>
-      </ul>
-      <p class="actions">
-        <a class="btn primary" href="https://github.com/myonie-git/Resume/blob/main/resume-zh_CN.pdf">简历（PDF）</a>
-        <a class="btn" href="https://github.com/myonie-git">GitHub</a>
-        <span class="mail">xingyc23 [at] mails.tsinghua.edu.cn</span>
-      </p>
+      <h3>Moeving</h3>
+      <p>MoE 推理系统通常按 Token 数均衡来放置专家，让每张卡分到差不多的 Token。我们在 8×A100 和 8×RTX 3090 上测了大量放置方案，发现最快的方案往往离均衡很远，因为时延还取决于通信，以及通信和计算怎样重叠。</p>
+      <p>Moeving 预测每种放置的时延，并随负载变化不断调整放置。集成到 vLLM 后，端到端时延相比 Token 均衡在 8×A100 上降低 18.0%，在 8×RTX 3090 上降低 43.4%。</p>
+      <p><a href="https://arxiv.org/abs/2612.37069">论文</a> · <a href="https://github.com/myonie-git/moeving">代码</a></p>
     </div>
-    <img class="hero-art" src="../img/hero.svg" alt="" width="360" height="280">
-  </section>
-
-  <section aria-labelledby="about">
-    <h2 id="about">关于我</h2>
-    <div class="prose">
-      <p>我是清华大学精密仪器系类脑计算研究中心的直博生，导师是施路平教授和赵蓉教授。2023 年本科毕业于浙江大学电子信息工程专业，同时获得计算机科学与技术双学位。</p>
-    </div>
-  </section>
-
-  <section aria-labelledby="news">
-    <h2 id="news">动态</h2>
-    <ul class="news">
-      <li><time datetime="2026-12">2026.12</time><span>两篇论文已在 arXiv 公开，代码已开源：关于 MoE 专家放置的 <a href="https://arxiv.org/abs/2612.37069">Moeving</a>，和关于整卡共享的 <a href="https://arxiv.org/abs/2612.37091">Dresha</a>。</span></li>
-      <li><time datetime="2026">2026</time><span>BACON 被 IEEE Transactions on Computer-Aided Design（TCAD）接收。</span></li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="research">
-    <h2 id="research">研究项目</h2>
-    <div class="cards">
-      <article class="card">
-        <img class="ill" src="../img/moeving.svg" alt="同一组专家在四张 GPU 上的两种放置：按 Token 均衡的放置因通信有一张卡最慢，按时延放置的方案更早完成" width="320" height="180" loading="lazy">
-        <div class="card-body">
-          <h3>Moeving<span class="sub">跟随负载漂移的 MoE 专家放置</span></h3>
-          <p class="status"><span class="pill">arXiv 2026</span><a href="https://arxiv.org/abs/2612.37069">论文</a><a href="https://github.com/myonie-git/moeving">代码</a></p>
-          <p class="desc">推理系统通常按各卡的 Token 数均衡来放置 MoE 专家。我们在 8×A100 和 8×RTX 3090 上发现，最快的放置往往离 Token 均衡很远，因为时延取决于计算和通信之间的相互影响。</p>
-          <p class="desc">Moeving 估算任一放置方案的时延，并随负载在 Token、请求和语义三个时间尺度上的漂移在线调整放置，已集成到 vLLM 中。</p>
-          <ul class="results">
-            <li><strong>−18.0%</strong><span>8×A100 上的端到端时延</span></li>
-            <li><strong>−43.4%</strong><span>8×RTX 3090 上，均相对 Token 均衡</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card">
-        <img class="ill" src="../img/dresha.svg" alt="一张 GPU 的时间线：大模型服务的内核之间穿插着留给测试的短时独占窗口" width="320" height="180" loading="lazy">
-        <div class="card-body">
-          <h3>Dresha<span class="sub">不独占 GPU，也能得到独占的测试结果</span></h3>
-          <p class="status"><span class="pill">arXiv 2026</span><a href="https://arxiv.org/abs/2612.37091">论文</a><a href="https://github.com/myonie-git/PAOD">代码</a></p>
-          <p class="desc">算子调优和冒烟测试要独占整卡才能测准，团队因此为它们预留了大量 GPU。在一个 98 卡集群两周的记录里，这些卡只有 3% 的时间在用。</p>
-          <p class="desc">Dresha 位于应用与 GPU 驱动之间，两者都无需修改。它在常驻服务的两个内核之间或空闲间隙把整卡交给测试，让每个测试运行在独立的上下文中，并把服务预留但未用的显存借给测试。</p>
-          <ul class="results">
-            <li><strong>≤1%</strong><span>测试计时与独占 GPU 的中位偏差</span></li>
-            <li><strong>1 / 9</strong><span>九种共享方式中，唯一同时满足服务 SLO 与计时准确</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card">
-        <img class="ill" src="../img/mooring.svg" alt="GPU 显存由专家权重和 KV 缓存共用；把冷专家移到众核芯片后，KV 缓存的空间变大" width="320" height="180" loading="lazy">
-        <div class="card-body">
-          <h3>Mooring<span class="sub">面向 MoE 推理的 GPU 与众核芯片协同</span></h3>
-          <p class="status"><span class="pill">在投 IEEE TCAD</span></p>
-          <p class="desc">MoE 的专家权重和 KV 缓存共用 GPU 显存，服务常常先被显存卡住，而 GPU 的算力还有富余。</p>
-          <p class="desc">Mooring 建模每个专家占用的显存和挤占的 KV 空间，决定哪些专家留在 GPU、哪些放到众核芯片上，并在 1,848 种配置中探索芯片规格与系统配比。</p>
-          <ul class="results">
-            <li><strong>80 vs 55</strong><span>req/s：8×H100 加 32 颗芯片，对比 16×H100（模型估计）</span></li>
-            <li><strong>7</strong><span>条关于芯片规格、系统配比与专家映射的设计准则</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card">
-        <img class="ill" src="../img/orderfree.svg" alt="五个 query 选中的 KV 记录；重排 query 后，大量访存变成片上命中" width="320" height="180" loading="lazy">
-        <div class="card-body">
-          <h3>OrderFree<span class="sub">面向稀疏注意力的无抖动 KV 复用</span></h3>
-          <p class="status"><span class="pill">在投 DAC 2027</span></p>
-          <p class="desc">稀疏注意力中，相邻 query 选中的 KV 有 68%–80% 重合，但片上 SRAM 只放得下其中一小部分，传统缓存会发生抖动。</p>
-          <p class="desc">一个窗口内的 query 可以按任意顺序执行，而且取数之前就知道各自选了哪些 KV。OrderFree 据此重排 query，并淘汰下次使用最远的记录，已完成 28 nm RTL 实现。</p>
-          <ul class="results">
-            <li><strong>½</strong><span>缺失率，相对最优传统策略</span></li>
-            <li><strong>1.39–2.03×</strong><span>注意力内核加速（周期级仿真）</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card">
-        <img class="ill" src="../img/chip.svg" alt="从 16 芯粒合封的众核芯片，到带 FPGA 和两颗芯片的板卡，再到 8 卡节点" width="320" height="180" loading="lazy">
-        <div class="card-body">
-          <h3>众核芯片系统<span class="sub">从芯粒到多卡节点（Tianjic-D）</span></h3>
-          <p class="status"><span class="pill">项目负责人</span></p>
-          <p class="desc">一颗由 16 个芯粒合封、集成 256 个计算核的芯片，已回片并成功点亮。</p>
-          <p class="desc">我负责 FPGA 控制器、LVDS 与 ACCLink 数据通路、评估板与计算板卡、8 卡节点方案，以及基于 Kubernetes 接入云平台。</p>
-          <ul class="results">
-            <li><strong>256</strong><span>个计算核，来自 16 个芯粒</span></li>
-            <li><strong>8 卡</strong><span>节点方案，ACCLink 互联</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="card">
-        <img class="ill" src="../img/bacon.svg" alt="带包围盒的机械臂和障碍物，经参数化模板与树搜索生成碰撞检测加速器" width="320" height="180" loading="lazy">
-        <div class="card-body">
-          <h3>BACON<span class="sub">面向任意刚体机器人的碰撞检测加速器</span></h3>
-          <p class="status"><span class="pill">IEEE TCAD 2026</span></p>
-          <p class="desc">碰撞检测是机器人运动规划的核心步骤，而每种机器人结构都需要不同的加速器。</p>
-          <p class="desc">BACON 用参数化模板生成加速器，并用蒙特卡洛树搜索按机器人结构确定参数，静态与动态障碍物分开处理。在 6 种机器人上、基于 Xilinx VCU118 FPGA 完成评估。</p>
-          <ul class="results">
-            <li><strong>17.85×</strong><span>相对 Jetson AGX Orin 的 CPU</span></li>
-            <li><strong>2.62×</strong><span>相对它的 GPU</span></li>
-          </ul>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section aria-labelledby="papers">
-    <h2 id="papers">学术论文</h2>
-    <ul class="items">
-      <li>
-        <div class="title" lang="en">BACON: A Body-Aware Framework for Parameterized Collision Detection Acceleration</div>
-        <div class="meta" lang="en"><span class="me">Yicheng Xing</span>, Dahu Feng, Hongyi Li, Xinglong Ji, Rong Zhao</div>
-        <div class="meta">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)，2026</div>
-      </li>
-      <li>
-        <div class="title" lang="en">Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving</div>
-        <div class="meta" lang="en"><span class="me">Yicheng Xing</span>, Xiayi Wang, Dahu Feng, Jianan Zhang, Yuping Zhao, Rong Zhao</div>
-        <div class="meta"><a href="https://arxiv.org/abs/2612.37069">arXiv:2612.37069</a>，2026 · <a href="https://github.com/myonie-git/moeving">代码</a></div>
-      </li>
-      <li>
-        <div class="title" lang="en">Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha</div>
-        <div class="meta" lang="en"><span class="me">Yicheng Xing</span>, Dahu Feng, Luping Shi, Rong Zhao</div>
-        <div class="meta"><a href="https://arxiv.org/abs/2612.37091">arXiv:2612.37091</a>，2026 · <a href="https://github.com/myonie-git/PAOD">代码</a></div>
-      </li>
-      <li>
-        <div class="title" lang="en">OrderFree: Thrash-Free Spatiotemporal KV Reuse for Sparse-Attention LLM Inference</div>
-        <div class="meta" lang="en"><span class="me">Yicheng Xing</span>, et al.</div>
-        <div class="meta">在投 DAC 2027</div>
-      </li>
-      <li>
-        <div class="title" lang="en">Mooring: KV-Aware Modeling and Design-Space Exploration of Heterogeneous GPU and Manycore Systems for MoE Inference</div>
-        <div class="meta" lang="en">Leshan Li, <span class="me">Yicheng Xing</span>, Xiqiao Sun, Dahu Feng, Luping Shi, Rong Zhao</div>
-        <div class="meta">在投 IEEE TCAD</div>
-      </li>
-    </ul>
-  </section>
-
-  <div class="two">
-    <section aria-labelledby="experience">
-      <h2 id="experience">实习经历</h2>
-      <ul class="items">
-        <li>
-          <div class="row"><span class="org">华为 2012 实验室</span><span class="when">2026.08 – 2026.11</span></div>
-          <div class="meta">中央软件院，研究实习生。昇腾 NPU 上的大模型推理优化：实现面向稀疏注意力的 KV 缓存量化算子，代码已贡献到 openEuler GVirt。</div>
-        </li>
-        <li>
-          <div class="row"><span class="org">探微芯联科技</span><span class="when">2025.09 – 2026.04</span></div>
-          <div class="meta">众核芯片系统的板卡设计与高速互联集成。</div>
-        </li>
-        <li>
-          <div class="row"><span class="org">快手科技</span><span class="when">2025.06 – 2025.08</span></div>
-          <div class="meta">高性能网络研发组，实习生。大规模训练的容错与启动加速。</div>
-        </li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="education">
-      <h2 id="education">教育背景</h2>
-      <ul class="items">
-        <li>
-          <div class="row"><span class="org">清华大学</span><span class="when">2023 – 至今</span></div>
-          <div class="meta">精密仪器系，直博生</div>
-        </li>
-        <li>
-          <div class="row"><span class="org">浙江大学</span><span class="when">2019 – 2023</span></div>
-          <div class="meta">电子信息工程，工学学士；计算机科学与技术双学位</div>
-        </li>
-      </ul>
-    </section>
   </div>
 
-  <section aria-labelledby="oss">
-    <h2 id="oss">开源项目</h2>
-    <ul class="items">
-      <li>
-        <div><a class="org" href="https://github.com/doulujiyao12/npu-sim">NPU-SiM</a></div>
-        <div class="meta">核心贡献者。面向多核 NPU 的仿真框架，覆盖从单核到大规模集群。</div>
-      </li>
-      <li>
-        <div><a class="org" href="https://gitcode.com/openeuler/GVirt">openEuler GVirt</a></div>
-        <div class="meta">贡献者。昇腾推理运行时中的注意力量化算子。</div>
-      </li>
-    </ul>
-  </section>
+  <div class="project">
+    <figure>
+      <a href="../img/fig-dresha.webp"><img src="../img/fig-dresha.webp" alt="四种共享 GPU 方式的时间线、常驻任务的步时与 SLO、突发测试的计时保真度" width="1005" height="584" loading="lazy"></a>
+      <figcaption>图取自论文图 1：四种共享 GPU 的方式、服务的步时，以及测试计时的保真度。</figcaption>
+    </figure>
+    <div>
+      <h3>Dresha</h3>
+      <p>算子调优和冒烟测试每次只用很短的 GPU 时间，但要独占整卡才能测准。团队因此给它们留出专门的 GPU，在一个 98 卡集群两周的记录里，这些卡只有 3% 的时间在用。</p>
+      <p>Dresha 让这类测试直接在正跑着推理或训练的 GPU 上运行：在任务的两个内核之间、或任务空闲时，把整卡交给测试，并在任务的时延预算内交还。测试计时与独占 GPU 的中位偏差在 1% 以内。</p>
+      <p><a href="https://arxiv.org/abs/2612.37091">论文</a> · <a href="https://github.com/myonie-git/PAOD">代码</a></p>
+    </div>
+  </div>
+
+  <div class="project wide">
+    <figure>
+      <a href="../img/fig-mooring.webp"><img src="../img/fig-mooring.webp" alt="每个微批次触及的专家比例、冷专家移到芯片显存后的请求率变化，以及带宽占用" width="1400" height="366" loading="lazy"></a>
+      <figcaption>图取自稿件图 1：每个微批次触及的专家比例、冷专家移到芯片显存后的请求率，以及带宽占用。</figcaption>
+    </figure>
+    <div>
+      <h3>Mooring</h3>
+      <p>MoE 推理中，专家权重和 KV 缓存共用 GPU 显存，服务常常先被显存卡住，而 GPU 的算力还有富余。Mooring 建模每个专家占用的显存和挤占的 KV 空间，据此决定哪些专家放到 GPU 旁的众核芯片上，以及这些芯片该设计成什么样。在这项设计空间研究中，8 张 H100 加 32 颗这样的芯片估计可支撑 80 req/s，而 16 张 H100 是 55 req/s。</p>
+    </div>
+  </div>
+
+  <div class="project">
+    <figure>
+      <a href="../img/fig-orderfree.webp"><img src="../img/fig-orderfree.webp" alt="片外显存与计算核之间的 KV 读取，以及片上 SRAM 的三种用法" width="1068" height="661" loading="lazy"></a>
+      <figcaption>图取自稿件图 1：KV 的读取路径，以及片上 SRAM 的三种用法。</figcaption>
+    </figure>
+    <div>
+      <h3>OrderFree</h3>
+      <p>稀疏注意力中，相邻 query 选中的 KV 记录大多相同，重合 68%–80%，但加速器核内的 SRAM 只放得下其中一小部分，传统缓存会发生抖动。</p>
+      <p>一个窗口内的 query 可以按任意顺序执行，而且在取数之前就知道各自选了哪些记录。OrderFree 据此重排 query，并淘汰下次使用最远的记录。周期级仿真中，注意力内核比最优的传统缓存策略快 1.39–2.03 倍。</p>
+    </div>
+  </div>
+
+  <div class="project text-only">
+    <h3>Tianjic-D 芯片系统</h3>
+    <p>我是 Tianjic-D 的项目负责人。这是一颗由 16 个芯粒合封、集成 256 个计算核的芯片，已回片并成功点亮。我负责的部分包括 FPGA 控制器、LVDS 与 ACCLink 链路、评估板与计算板卡、8 卡节点的方案设计，以及让芯片通过 Kubernetes 接入云平台。</p>
+  </div>
+
+  <div class="project">
+    <figure>
+      <a href="../img/fig-bacon.webp"><img src="../img/fig-bacon.webp" alt="六种机器人的渲染图与拓扑结构，以及其中一种机器人的连杆、关节和碰撞体" width="1066" height="494" loading="lazy"></a>
+      <figcaption>图取自论文图 1：六种机器人，以及其中一种的结构。</figcaption>
+    </figure>
+    <div>
+      <h3>BACON</h3>
+      <p>没有硬件加速时，碰撞检测要占机器人运动规划 40%–90% 的处理时间，而每种机器人结构都需要不同的加速器。</p>
+      <p>BACON 用参数化模板生成加速器，并用蒙特卡洛树搜索为每种机器人确定参数。在 Xilinx VCU118 FPGA 上，6 种机器人的平均结果比 Jetson AGX Orin 的 CPU 快 17.85 倍，比它的 GPU 快 2.62 倍。</p>
+    </div>
+  </div>
 
   <footer>最后更新：2026 年 12 月</footer>
 </main>
