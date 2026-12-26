@@ -13,10 +13,13 @@
 <main>
   <div class="lang"><span aria-current="page">English</span> · <a href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a></div>
 
-  <h1>Yicheng Xing<span class="alt" lang="zh-Hans">邢毅诚</span></h1>
-  <p>I am a Ph.D. student at the Center for Brain-Inspired Computing Research, Department of Precision Instrument, Tsinghua University, advised by Prof. Luping Shi and Prof. Rong Zhao. Before that, I studied electronic information engineering at Zhejiang University, with a second degree in computer science.</p>
-  <p>I work on systems for large language model inference. My recent projects are about serving MoE models and sharing GPUs. Earlier I worked on hardware, from FPGA accelerators to the boards and links of a many-core chip.</p>
-  <p class="contact">Email: xingyc23 [at] mails.tsinghua.edu.cn · <a href="https://github.com/myonie-git/Resume/blob/main/resume-zh_CN.pdf">CV (in Chinese)</a> · <a href="https://github.com/myonie-git">GitHub</a></p>
+  <header>
+    <h1>Yicheng Xing<span class="alt" lang="zh-Hans">邢毅诚</span></h1>
+    <p class="role">Ph.D. student, Tsinghua University</p>
+    <p>I am a Ph.D. student at the Center for Brain-Inspired Computing Research, Department of Precision Instrument, Tsinghua University, advised by Prof. Luping Shi and Prof. Rong Zhao. Before that, I studied electronic information engineering at Zhejiang University, with a second degree in computer science.</p>
+    <p>I work on systems for large language model inference. My recent projects are about serving MoE models and sharing GPUs. Earlier I worked on hardware, from FPGA accelerators to the boards and links of a many-core chip.</p>
+    <p class="contact">xingyc23 [at] mails.tsinghua.edu.cn<a href="https://github.com/myonie-git/Resume/blob/main/resume-zh_CN.pdf">CV (in Chinese)</a><a href="https://github.com/myonie-git">GitHub</a></p>
+  </header>
 
   <h2>News</h2>
   <ul class="plain news">
@@ -26,134 +29,112 @@
 
   <h2>Publications</h2>
   <ul class="plain">
-    <li>
+    <li class="pub">
       <div class="title">BACON: A Body-Aware Framework for Parameterized Collision Detection Acceleration</div>
-      <div class="meta"><span class="me">Yicheng Xing</span>, Dahu Feng, Hongyi Li, Xinglong Ji, Rong Zhao</div>
-      <div class="meta">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2026</div>
+      <div class="small"><span class="me">Yicheng Xing</span>, Dahu Feng, Hongyi Li, Xinglong Ji, Rong Zhao</div>
+      <div class="small"><i>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</i>, 2026</div>
     </li>
-    <li>
+    <li class="pub">
       <div class="title">Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving</div>
-      <div class="meta"><span class="me">Yicheng Xing</span>, Xiayi Wang, Dahu Feng, Jianan Zhang, Yuping Zhao, Rong Zhao</div>
-      <div class="meta">arXiv:2612.37069, 2026 · <a href="https://arxiv.org/abs/2612.37069">paper</a> · <a href="https://github.com/myonie-git/moeving">code</a></div>
+      <div class="small"><span class="me">Yicheng Xing</span>, Xiayi Wang, Dahu Feng, Jianan Zhang, Yuping Zhao, Rong Zhao</div>
+      <div class="small"><i>arXiv:2612.37069</i>, 2026 · <a href="https://arxiv.org/abs/2612.37069">paper</a> · <a href="https://github.com/myonie-git/moeving">code</a></div>
     </li>
-    <li>
+    <li class="pub">
       <div class="title">Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha</div>
-      <div class="meta"><span class="me">Yicheng Xing</span>, Dahu Feng, Luping Shi, Rong Zhao</div>
-      <div class="meta">arXiv:2612.37091, 2026 · <a href="https://arxiv.org/abs/2612.37091">paper</a> · <a href="https://github.com/myonie-git/PAOD">code</a></div>
+      <div class="small"><span class="me">Yicheng Xing</span>, Dahu Feng, Luping Shi, Rong Zhao</div>
+      <div class="small"><i>arXiv:2612.37091</i>, 2026 · <a href="https://arxiv.org/abs/2612.37091">paper</a> · <a href="https://github.com/myonie-git/PAOD">code</a></div>
     </li>
-    <li>
+    <li class="pub">
       <div class="title">OrderFree: Thrash-Free Spatiotemporal KV Reuse for Sparse-Attention LLM Inference</div>
-      <div class="meta"><span class="me">Yicheng Xing</span>, et al.</div>
-      <div class="meta">Under review at DAC 2027</div>
+      <div class="small"><span class="me">Yicheng Xing</span>, et al.</div>
+      <div class="small">Under review at DAC 2027</div>
     </li>
-    <li>
+    <li class="pub">
       <div class="title">Mooring: KV-Aware Modeling and Design-Space Exploration of Heterogeneous GPU and Manycore Systems for MoE Inference</div>
-      <div class="meta">Leshan Li, <span class="me">Yicheng Xing</span>, Xiqiao Sun, Dahu Feng, Luping Shi, Rong Zhao</div>
-      <div class="meta">Under review at IEEE TCAD</div>
+      <div class="small">Leshan Li, <span class="me">Yicheng Xing</span>, Xiqiao Sun, Dahu Feng, Luping Shi, Rong Zhao</div>
+      <div class="small">Under review at IEEE TCAD</div>
     </li>
   </ul>
 
   <h2>Experience</h2>
   <ul class="plain">
     <li>
-      <div class="row"><span class="title">Huawei, 2012 Laboratories</span><span class="when">Aug. 2026 – Nov. 2026</span></div>
-      <div class="meta">Research intern, Central Software Institute. Quantized KV-cache operators for sparse attention on Ascend NPUs, contributed to openEuler GVirt.</div>
+      <div class="row"><span class="org">Huawei, 2012 Laboratories</span><span class="when">Aug. 2026 – Nov. 2026</span></div>
+      <div class="small">Research intern, Central Software Institute. Quantized KV-cache operators for sparse attention on Ascend NPUs, contributed to openEuler GVirt.</div>
     </li>
     <li>
-      <div class="row"><span class="title">Tanwei Chiplink</span><span class="when">Sep. 2025 – Apr. 2026</span></div>
-      <div class="meta">Board design and high-speed interconnect integration for a many-core chip system.</div>
+      <div class="row"><span class="org">Tanwei Chiplink</span><span class="when">Sep. 2025 – Apr. 2026</span></div>
+      <div class="small">Board design and high-speed interconnect integration for a many-core chip system.</div>
     </li>
     <li>
-      <div class="row"><span class="title">Kuaishou Technology</span><span class="when">Jun. 2025 – Aug. 2025</span></div>
-      <div class="meta">Intern, high-performance networking group. Fault tolerance and fast start-up for large-scale training.</div>
+      <div class="row"><span class="org">Kuaishou Technology</span><span class="when">Jun. 2025 – Aug. 2025</span></div>
+      <div class="small">Intern, high-performance networking group. Fault tolerance and fast start-up for large-scale training.</div>
     </li>
   </ul>
 
   <h2>Education</h2>
   <ul class="plain">
     <li>
-      <div class="row"><span class="title">Tsinghua University</span><span class="when">2023 – present</span></div>
-      <div class="meta">Ph.D. student, Department of Precision Instrument</div>
+      <div class="row"><span class="org">Tsinghua University</span><span class="when">2023 – present</span></div>
+      <div class="small">Ph.D. student, Department of Precision Instrument</div>
     </li>
     <li>
-      <div class="row"><span class="title">Zhejiang University</span><span class="when">2019 – 2023</span></div>
-      <div class="meta">B.E. in electronic information engineering, second degree in computer science and technology</div>
+      <div class="row"><span class="org">Zhejiang University</span><span class="when">2019 – 2023</span></div>
+      <div class="small">B.E. in electronic information engineering, second degree in computer science and technology</div>
     </li>
   </ul>
 
   <h2>Open source</h2>
   <ul class="plain">
-    <li><a class="title" href="https://github.com/doulujiyao12/npu-sim">NPU-SiM</a> <span class="meta">— core contributor. A simulator for multi-core NPUs, from a single core up to large clusters.</span></li>
-    <li><a class="title" href="https://gitcode.com/openeuler/GVirt">openEuler GVirt</a> <span class="meta">— contributor. Quantized attention operators for the Ascend inference runtime.</span></li>
+    <li><a class="org" href="https://github.com/doulujiyao12/npu-sim">NPU-SiM</a><div class="small">Core contributor. A simulator for multi-core NPUs, from a single core up to large clusters.</div></li>
+    <li><a class="org" href="https://gitcode.com/openeuler/GVirt">openEuler GVirt</a><div class="small">Contributor. Quantized attention operators for the Ascend inference runtime.</div></li>
   </ul>
 
   <h2>Projects</h2>
 
-  <div class="project">
-    <figure>
-      <a href="img/fig-moeving.webp"><img src="img/fig-moeving.webp" alt="Scatter plots of speedup against token-assignment imbalance for many expert placements on 8×A100 and 8×RTX 3090" width="1010" height="471" loading="lazy"></a>
-      <figcaption>Fig. 1 of the paper: token balance misranks expert placements.</figcaption>
-    </figure>
-    <div>
-      <h3>Moeving</h3>
-      <p>MoE serving systems usually place experts so that every GPU receives about the same number of tokens. When we measured many placements on 8×A100 and 8×RTX 3090 servers, the fastest ones were often far from balanced, because latency also depends on communication and on how it overlaps with computation.</p>
-      <p>Moeving predicts the latency of a placement and keeps adjusting the placement as the workload changes. In vLLM, it reduces end-to-end latency by 18.0% on 8×A100 and by 43.4% on 8×RTX 3090 compared with token balancing.</p>
-      <p><a href="https://arxiv.org/abs/2612.37069">paper</a> · <a href="https://github.com/myonie-git/moeving">code</a></p>
-    </div>
-  </div>
+  <section class="project">
+    <h3>Moeving</h3>
+    <p class="what">Expert placement for MoE serving · <a href="https://arxiv.org/abs/2612.37069">paper</a> · <a href="https://github.com/myonie-git/moeving">code</a></p>
+    <figure class="narrow"><a href="img/fig-moeving.webp"><img src="img/fig-moeving.webp" alt="Workflow of Moeving: the serving engine feeds three loops that anticipate, track and absorb workload changes, and an evaluator and optimizer that produce new placements" width="1015" height="887" loading="lazy"></a></figure>
+    <p>MoE serving systems usually place experts so that every GPU receives about the same number of tokens. When we measured many placements on 8×A100 and 8×RTX 3090 servers, the fastest ones were often far from balanced, because latency also depends on communication and on how it overlaps with computation.</p>
+    <p>Moeving predicts the latency of a placement and keeps adjusting the placement as the workload changes: at every decoding step, at every window of requests, and over hours to days. In vLLM, it reduces end-to-end latency by 18.0% on 8×A100 and by 43.4% on 8×RTX 3090 compared with token balancing.</p>
+  </section>
 
-  <div class="project">
-    <figure>
-      <a href="img/fig-dresha.webp"><img src="img/fig-dresha.webp" alt="Four ways to share a GPU over time, the step time of the resident workload against its SLO, and the timing fidelity of burst tests" width="1005" height="584" loading="lazy"></a>
-      <figcaption>Fig. 1 of the paper: four ways to share a GPU, the service's step time, and the test's timing fidelity.</figcaption>
-    </figure>
-    <div>
-      <h3>Dresha</h3>
-      <p>Kernel tuning and smoke tests need a GPU only briefly, but they need all of it to time kernels correctly. Teams therefore keep GPUs aside for them, and in a two-week trace of a 98-GPU cluster these GPUs were busy 3% of the time.</p>
-      <p>Dresha lets such tests run on GPUs that are busy with inference or training. It gives the whole GPU to a test between two kernels of the running job, or while the job is idle, and returns it within the job's latency budget. Median test timings stay within 1% of a dedicated GPU.</p>
-      <p><a href="https://arxiv.org/abs/2612.37091">paper</a> · <a href="https://github.com/myonie-git/PAOD">code</a></p>
-    </div>
-  </div>
+  <section class="project">
+    <h3>Dresha</h3>
+    <p class="what">Sharing whole GPUs between services and short tests · <a href="https://arxiv.org/abs/2612.37091">paper</a> · <a href="https://github.com/myonie-git/PAOD">code</a></p>
+    <figure class="narrow"><a href="img/fig-dresha.webp"><img src="img/fig-dresha.webp" alt="Architecture of Dresha: a daemon, a forwarder and an arbiter decide when a burst test may use the GPU of a resident workload; host and guest libraries sit between the applications and the GPU driver" width="1025" height="713" loading="lazy"></a></figure>
+    <p>Kernel tuning and smoke tests need a GPU only briefly, but they need all of it to time kernels correctly. Teams therefore keep GPUs aside for them, and in a two-week trace of a 98-GPU cluster these GPUs were busy 3% of the time.</p>
+    <p>Dresha lets such tests run on GPUs that are busy with inference or training. Small libraries loaded into both programs stop the running job between two kernels, or while it is idle, give the whole GPU to the test, and return it within the job's latency budget. Median test timings stay within 1% of a dedicated GPU.</p>
+  </section>
 
-  <div class="project wide">
-    <figure>
-      <a href="img/fig-mooring.webp"><img src="img/fig-mooring.webp" alt="Share of experts touched per micro-batch, estimated request rate as cold experts move to chip DRAM, and bandwidth use" width="1400" height="366" loading="lazy"></a>
-      <figcaption>Fig. 1 of the manuscript: experts touched per micro-batch, request rate as cold experts move to chip memory, and bandwidth use.</figcaption>
-    </figure>
-    <div>
-      <h3>Mooring</h3>
-      <p>In MoE serving, expert weights and the KV cache share GPU memory, so a service often runs out of memory while its GPUs still have compute to spare. Mooring models how much memory each expert takes and how much KV space it displaces, and uses the model to decide which experts move to many-core chips next to the GPUs and what those chips should look like. In this design-space study, 8 H100s with 32 such chips are estimated to serve 80 requests/s, against 55 for 16 H100s.</p>
-    </div>
-  </div>
+  <section class="project">
+    <h3>OrderFree</h3>
+    <p class="what">KV reuse for sparse-attention accelerators · under review at DAC 2027</p>
+    <figure class="wide"><a href="img/fig-orderfree.webp"><img src="img/fig-orderfree.webp" alt="The KV path of the sparse-attention engine: reorder and annotation units, a tag store with victim selection and bypass, a KV data array, and the attention engine with an order-insensitive softmax lane" width="1400" height="367" loading="lazy"></a></figure>
+    <p>With sparse attention, neighbouring queries select mostly the same KV records, with 68–80% overlap, but the on-chip SRAM of an accelerator core holds only a small part of them, and conventional caches thrash.</p>
+    <p>The queries in a window can run in any order, and their selections are known before any record is fetched. OrderFree reorders the queries and evicts the record whose next use is farthest away; the figure shows the hardware path that does this. In cycle-level simulation, the attention kernel runs 1.39–2.03× faster than with the best conventional cache policy.</p>
+  </section>
 
-  <div class="project">
-    <figure>
-      <a href="img/fig-orderfree.webp"><img src="img/fig-orderfree.webp" alt="The KV gather between off-chip memory and a compute core, and three ways to use the on-chip SRAM" width="1068" height="661" loading="lazy"></a>
-      <figcaption>Fig. 1 of the manuscript: the KV gather, and three ways to use on-chip SRAM.</figcaption>
-    </figure>
-    <div>
-      <h3>OrderFree</h3>
-      <p>With sparse attention, neighbouring queries select mostly the same KV records, with 68–80% overlap, but the on-chip SRAM of an accelerator core holds only a small part of them, and conventional caches thrash.</p>
-      <p>The queries in a window can run in any order, and their selections are known before any record is fetched. OrderFree reorders the queries and evicts the record whose next use is farthest away. In cycle-level simulation, the attention kernel runs 1.39–2.03× faster than with the best conventional cache policy.</p>
-    </div>
-  </div>
+  <section class="project">
+    <h3>BACON</h3>
+    <p class="what">Collision-detection accelerators for robots · IEEE TCAD 2026</p>
+    <figure class="wide"><a href="img/fig-bacon.webp"><img src="img/fig-bacon.webp" alt="Flow of BACON: a robot model is parsed, parameters are extracted, grouping and scheduling are set by search, a parameterized template is generated and deployed to FPGA hardware" width="1400" height="416" loading="lazy"></a></figure>
+    <p>Without hardware support, collision detection takes 40–90% of the processing time in robot motion planning, and each robot body needs a different accelerator.</p>
+    <p>BACON turns a robot model into an accelerator in a few steps: it parses the robot, extracts its parameters, chooses the grouping and checking order with Monte Carlo tree search, and fills in a parameterized hardware template. On a Xilinx VCU118 FPGA, averaged over six robots, it is 17.85× faster than the CPU and 2.62× faster than the GPU of a Jetson AGX Orin.</p>
+  </section>
 
-  <div class="project text-only">
+  <section class="project">
+    <h3>Mooring</h3>
+    <p class="what">GPUs and many-core chips for MoE inference · under review at IEEE TCAD</p>
+    <p>In MoE serving, expert weights and the KV cache share GPU memory, so a service often runs out of memory while its GPUs still have compute to spare. Mooring models how much memory each expert takes and how much KV space it displaces, and uses the model to decide which experts move to many-core chips next to the GPUs and what those chips should look like. In this design-space study, 8 H100s with 32 such chips are estimated to serve 80 requests/s, against 55 for 16 H100s.</p>
+  </section>
+
+  <section class="project">
     <h3>Tianjic-D chip system</h3>
-    <p>I am the project lead of Tianjic-D, a 256-core chip built from 16 chiplets in one package. It has been taped out and powered on. My part covers the FPGA controller, the LVDS and ACCLink links, the evaluation and compute boards, the design of an eight-card node, and running the chip under Kubernetes on a cloud platform.</p>
-  </div>
-
-  <div class="project">
-    <figure>
-      <a href="img/fig-bacon.webp"><img src="img/fig-bacon.webp" alt="Rendered images and topological structures of six robots, and the links, joints and collision objects of one robot" width="1066" height="494" loading="lazy"></a>
-      <figcaption>Fig. 1 of the paper: the six robots, and the structure of one of them.</figcaption>
-    </figure>
-    <div>
-      <h3>BACON</h3>
-      <p>Without hardware support, collision detection takes 40–90% of the processing time in robot motion planning, and each robot body needs a different accelerator.</p>
-      <p>BACON generates the accelerator from a parameterized template and chooses its parameters for each robot with Monte Carlo tree search. On a Xilinx VCU118 FPGA, averaged over six robots, it is 17.85× faster than the CPU and 2.62× faster than the GPU of a Jetson AGX Orin.</p>
-    </div>
-  </div>
+    <p class="what">Project lead</p>
+    <p>Tianjic-D is a 256-core chip built from 16 chiplets in one package. It has been taped out and powered on. My part covers the FPGA controller, the LVDS and ACCLink links, the evaluation and compute boards, the design of an eight-card node, and running the chip under Kubernetes on a cloud platform.</p>
+  </section>
 
   <footer>Last updated December 2026</footer>
 </main>
